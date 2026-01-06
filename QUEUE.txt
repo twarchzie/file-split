@@ -1,0 +1,153 @@
+QUEUE (ANTRIAN)
+
+Antrian di bank
+Antrian pengiriman email
+Antrian printer
+Antrian pemrosesan di CPU
+Antrian scanning file dengan aplikasi antivirus
+Antrian download/upload file dari internet
+
+KONSEP DARI QUEUE:
+
+digunakan sebagai struktur data pada beberapa prgram
+merupakan konsep umum dan banyak implementasi nya di beberapa program
+di ibaratkan data yang tersusun dan antri untuk di proses
+seperti konsep antrian di bank siapa yang duluan datang dia duluan yang akan di proses
+data mana duluan yang di inputkan ke dalam queue maka data itulah yang akan di proses
+beda dengan stack (data terakhir yang akan di proses)
+
+
+STRUKTUR LINIER:
+1) Ilustrasi seperti garis lurus atau blok yang tersusun seperti garis lurus
+2) Proses menambahkan data/item/barang dari salah satu ujung
+3) Proses mengeluarkan data/item/barang dari salah satu ujung
+
+data dimasukkan dari belakang lalu data diletakkan di depan,
+ketika data ingin diproses atau dikeluarkan, 
+maka data yang di depan itu diproses duluan, lalu data yang berikutnya sampai habis datanya
+
+IMPLEMENTASI 
+1) Fixed Sized Array
+2) Linked List (ukuran queue jauh lebih flexible)
+
+KARAKTERISTIK QUEUE
+1) First In First Out (FIFO)
+2) Method di queue (mirip stack): 
+  - Enqueue (push = memasukkan data), 
+  - Dequeue (pop = mengeluarkan data), 
+  - Tail/property (top)
+
+Apa peran dari property Tail pada Queue?
+=> Property Tail berfungsi untuk menunjukkan posisi ATAU 
+=> sebagai penanda ujung belakang Queue yang menunjukkan elemen terakhir. 
+=> Tail digunakan saat proses enqueue untuk menentukan posisi penyimpanan data baru 
+=> agar urutan FIFO (First In First Out) tetap terjaga.
+
+APLIKASI/IMPLEMENTASI
+1) Mass Processing
+  - Reading/writing big file
+  - Read/Write data on DB
+  - Bulk Mail
+  - CPU Processing
+  - Message Broker
+  - Transfering data (download, upload)
+2) Traversal
+  - Breadth First Search (kalau di stack implementasi nya di depth first search)
+
+
+Berikut ini contoh kasus yang tepat menggunakan Queue => Mengupload file dalam ukuran besar
+
+
+BAGAIMANA MEMBUAT QUEUE DALAM ARRAY
+1) Buat class Queue
+2) Field:
+data
+tail
+3) Method:
+ - Enqueue 
+   => memasukkan data di indeks paling depan, tidak dimulai dari belakang. Ketika ada data baru, maka diletakkan di belakang A.
+
+ - Dequeue
+   => ambil di indeks 0, simpan kedalam sebuah variabel sementara lalu tail nya dikurangi, data terakhir dipindah kedepan
+
+BAGAIMANA JIKA QUEUE PENUH / KOSONG??? 
+1) Penuh
+bisa ngeluarkan Exception/eror
+Array doubling (hanya berlaku untuk queue yang berbasis array, jumlah nilai/data dalam array itu ditentukan)
+
+2) Kosong
+Return null/negative (kalau di method pop), (mengeluarkan return integer)
+Exception
+Array doubling (memperbanyak isi array menjadi 2x lipat)
+
+Tambahan
+head => mencatat indeks head/indeks pangkal nya ada dimana, jadi indeks ini tujuan nya adalah untuk mendeteksi dmn head nya
+seandainya kita melakukan dequeue, maka di dequeue di head/kepala nya
+size => berguna untuk queue yang sirkuler (berputar-putar) konsep penyimpanan data nya 
+
+isEmpty() =>
+isFull() =>
+peek => melihat data yang akan di ambil tapi datanya belum dikeluarkan atau belum dihapus
+offer => biasanya dipakai untuk menambahkan data seperti enqueue, jika queue nya penuh maka tidak akan mengeluarkan eror tapi sesuatu yang lain tapi ga menyebabkan eror
+
+CARA MEMBUAT QUEUE UNTUK STRING
+1) Buat class Queue
+2) Field
+Tail
+Data (Array of String)
+3) Method
+Enqueue dengan parameter String
+Dequeue dengan return type String
+
+CONTOH KASUS: CAPITAL EACH WORD
+1) Diinputkan sebuah kalimat
+"Saya belajar struktur data"
+2) Outputkan menjadi
+Saya"
+Belajar"
+"Struktur"
+"Data"
+
+QUEUE TIPE DATA GENERIC
+=> akan memudahkan untuk gonta ganti tipe data, susah jika tidak dibuat generic
+1) Buat class Queue
+2) Field
+Data (Array of T)
+3) Method
+Enqueue dengan parameter T
+Dequeue dengan return type T
+
+
+TIPE DATA YANG TIDAK COCOK DIGUNAKAN DI QUEUE ADALAH TREE
+
+
+PERFORMANSI QUEUE
+1) Enqueue => O(1) => Tetap konstan, karena memasukkan data
+2) Dequeue => O(N) => (N= Linear), jika data yang disimpan ada 2 maka waktu yang dibutuhkan ada 2, maksudnya ngikut tergantung jumlah data nya
+Setiap elemen digeser ke awal queue
+
+CIRCULAR QUEUE
+
+
+Java Built-in Queue
+1) PriorityQueue
+2) Generic
+3) LinkedList Based
+
+KETERBATASAN (CONSTRAINT)
+1) Tidak dapat menyisipkan data di tengah-tengah bahkan di awal.
+2) Tidak cocok untuk Algoritma Pencarian (Searching) atau Algoritma Pengurutan (Sorting)
+Java
+3) Tidak cocok untuk reversing
+
+
+RINGKASAN
+
+1) Struktur Data Linier
+2) First In First Out (FIFO)
+3) Enqueue. Dequeue, Tail
+4) Base: Fixed Sized Array dan Linked List
+5) Implementasi ke Int, String, User Defined Class, Generic
+6) Performansi O(1) atau konstan
+7) Aplikasi: Mass Processing, Traversal
+8) Adanya keterbatasan (Constraint)

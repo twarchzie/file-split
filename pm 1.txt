@@ -1,0 +1,78 @@
+tipe data di java: primitif dan reference (sebenarnya ada 3 satu lagi special)
+
+string termasuk tipe data reference
+bisa dibikin class sebagai tipe data
+array termasuk tipe data reference
+
+java itu strongly typed language, artinya java adalah bahasa pemrograman yang aturan penulisan syntax nya ketat dan gabisa bikin codign kalau ga ikut aturan java
+setiap variabel harus di definisikan dulu tipe data nya 
+
+tipe data primitive:
+1)integer(bilangan bulat), ada: byte, short, int, long
+2)floating point(angka berkoma, pecahan), ada: float dan double
+3)boolean, ada: boolean
+4)character, ada: char
+
+tipe data reference: 
+1)class (apapun ketika dibikin sebuah class bisa dijasikan sebuah tipe data dan tergantung kebutuhan)
+2)abstract class
+3)interface
+
+contoh class yang sering dibuat dulu:
+1)string, 
+2)scanner, 
+3)file, dsb.
+
+operator: setiap ekspresi(gabungan dari operan dan operator) selalu menghasilkan sebuah tipe data
+contoh= aritmatika, kalibataku, operator sama dengan (=)
+=> int hasil = 10(operand) /(operator) 3(operand);
+ekspresi ini akan menghasilkan angka lagi yang tipe nya bermacam-macam, ekspresi juga menghasilkan tipe data baru
+
+ga semua operator bisa diterapkan di operan" tertentu, sebagian besar operator digunakan pada tipe data angka dan boolean
+
+OOP (Object Oriented Programming)
+
+1)Class, terdiri dari: field, method, constant, enumeration
+2)Object itu instance(hasil cetakan bentuk implementasi). Ketika membuat instance dari sebuah class, class(cetakan) nya cukup 1 dan instance(hasil) nya bisa banyak
+berbeda antar object, 
+menjalankan method dan mengakses field, 
+membuat instance dengan keyword new + constructor
+3)Class menjadi tipe data reference
+
+class itu seperti cetakan dan object seperi hasil cetakan
+
+-Field/Variabel
+1)Static Variable (di dalam class dan di luar method+static)
+2)Instance Variable (di dalam class dan di luar method)
+3)Local Variable (di dalam method)
+
+-Method
+1)Access Modifier (cari materi bapak sebelumnya tentang ini
+  a. Public, bisa diakses di: class, package, subclass, global
+  b. Protected, bisa diakses di: class, package, subclass
+  c. Default, bisa diakses di: class, package
+  d. Private, bisa diakses di: class
+2)Static
+  a. Static, field maupun method itu kepunyaan class (cara mengakses dari class) static ada 1 di class
+  b. Non-Static, field/method yang dimiliki(berarti cara mengakses) oleh object, ada di setiap object
+3)Return Type
+4)Parameter
+5)Signature
+
+-Return Type dan Field/Variable
+return type merupakan tipe data yang akan dihasilkan kalau field data yang disimpan dalam variabel. Parameter(data yang di masukkan) lawan dari return type 
+semua tipe data bisa dimasukkan dalam return type 
+
+1) Tipe data Primitive
+2)           Reference (class)
+3)           Enumeration
+4)           Array
+5)           Abstrak (bisa dimasukkan ke return type atau ke field)
+
+-Paramter/Argument
+yaitu value yang dimasukkan kedalam method yang berkebalikan dengan return type
+bisa buat tanpa parameter, satu parameter, lebih dari satu parameter
+boleh tipe data sejenis, berbeda jenis tergantung gimana kebutuhannya
+
+-Signature, arah signature dari method
+yaitu kombinasi dari jumlah dari parameter, tipe data, urutan pada parameter(boleh kosong atau ga 1/2 parameter)
